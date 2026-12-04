@@ -10,7 +10,7 @@
 
 ## About me
 
-I'm a Business Administration student at the American University in Cairo, majoring in **Management of Information and Communication Technology**. I like the space where business problems meet technology: I've reviewed financial statements as an Assurance intern at **PwC Egypt**, built automations with **n8n**, and worked on products end to end, from requirements and UX design to a working app, a database and dashboards.
+I'm a Business Administration student at the American University in Cairo, majoring in **Management of Information and Communication Technology**. I like the space where business problems meet technology. I've reviewed financial statements as an Assurance intern at **PwC Egypt**, built automations with **n8n**, and worked on products end to end, from requirements and UX design to a working app, a database and dashboards.
 
 **What I work with:** product requirements and UX design · SQL and PostgreSQL · Power BI and Excel · Flutter · prompt engineering and AI tools (Lovable, v0, n8n) · Agile/Scrum with Jira and GitHub.
 
@@ -92,16 +92,57 @@ Worked with Henkel mentors on the Egyptian launch of **Persil Power Gel**, to ge
 
 ---
 
-### 4. F&B events calendar platform
-*Digital Transformation, AUC · Spring 2026 · Product Owner*
+### 4. Masr Eats: F&B events calendar
+*Digital Transformation, AUC · Spring 2026 · Product Owner · [**live MVP**](https://sponsored-events-analytics.vercel.app/)*
 
-A digital platform that brings **F&B events in Egypt into one calendar**. Consumers can discover, book and pay for events, and organizers can manage their bookings.
+A digital platform that brings **food and beverage events in Egypt into one calendar**: food festivals, pop-up dinners, masterclasses and seasonal events in 8 cities. Consumers discover and book events, organizers promote theirs, and sponsors reach the right audience.
 
-- As **Product Owner** in a Scrum team, I set the product vision and priorities across four sprints: the as-is and to-be processes, the business model and value proposition canvases, personas and the solution architecture.
-- Built the **MVP as a web app with v0**, including an events calendar, event pages and a booking flow.
-- Built **Power BI dashboards** to track bookings, attendance, revenue and user growth, alongside the **TCO and ROI analysis**.
+<img src="assets/masreats-home.jpg" alt="Masr Eats home page: Discover Culinary Experiences, active events, cities, selling-fast events" width="100%">
 
-**Tools:** v0 · Power BI · Business Model Canvas · swimlane process mapping
+**What I did**
+- **Designed the Power BI dashboards**: one view for each user group, each with its own KPI targets.
+  - **Calendar owner:** a financial overview of platform revenue split by commission, featured listings, subscriptions and sponsorships, plus revenue per sponsor and customer acquisition cost (target under EGP 30 per user).
+  - **Event organizers:** separate Gold and Silver tier views of fill rate (target ≥ 80%), ratings (≥ 85%), revenue (≥ EGP 40,000) and fill rate by event type.
+  - **Customers:** events attended, trending event types and events across Egypt by city.
+- **Built part of the MVP in v0**: the events calendar, with filters by type, city, price and rating, event pages, and live "spots left" booking status.
+- As **Product Owner**, set priorities across four sprints: the as-is and to-be processes, the business model and value proposition canvases, personas, the solution architecture, and the TCO and ROI analysis.
+
+<table>
+<tr>
+<td width="50%"><img src="assets/masreats-events.jpg" alt="Masr Eats events grid with filters by event type and location"><br><sub>Browse and filter events, with live booking levels.</sub></td>
+<td width="50%"><img src="assets/masreats-event-page.jpg" alt="Masr Eats event page: Cairo Food Week day pass, 76 spots left, Book Now"><br><sub>Each event page shows price, spots left and a booking button.</sub></td>
+</tr>
+</table>
+
+**Data model:** a star schema with fact tables for bookings, revenue streams and sessions, and dimension tables for events, organizers, sponsors and users · [download the Power BI file](assets/fb-events-dashboard.pbix)
+
+**Tools:** v0 · Vercel · Power BI (DAX measures, KPI cards, role-based pages) · Business Model Canvas · swimlane process mapping
+
+---
+
+### 5. DRAPE: fashion retail prototype
+*Course assignment, AUC · Spring 2026 · built on my own with v0*
+
+A clickable MVP for a fashion retailer that links the **online store with its physical branches**. Shoppers and staff use the same app, and each of the 4 roles gets its own view.
+
+<table>
+<tr>
+<td width="50%"><img src="assets/drape-shop.jpg" alt="DRAPE shop: product grid with category chips, sale prices and filters"><br><sub><b>Shopper:</b> browse by category, filter and sort, sale prices.</sub></td>
+<td width="50%"><img src="assets/drape-product.jpg" alt="DRAPE product page: colour and size options, stock left, add to cart"><br><sub>Product page with colour and size options and low-stock warnings.</sub></td>
+</tr>
+<tr>
+<td width="50%"><img src="assets/drape-roles.jpg" alt="DRAPE role picker: Shopper, Store Associate, Inventory Manager, Store Admin"><br><sub>One sign-in and four roles.</sub></td>
+<td width="50%"><img src="assets/drape-associate.jpg" alt="DRAPE store associate view: tasks completed, pending tasks, priority tasks"><br><sub><b>Store associate:</b> priority tasks and product lookup across branches.</sub></td>
+</tr>
+<tr>
+<td width="50%"><img src="assets/drape-inventory.jpg" alt="DRAPE inventory receiving: pending shipments, expected vs received quantities"><br><sub><b>Inventory manager:</b> receive shipments and track low stock.</sub></td>
+<td width="50%"><img src="assets/drape-admin.jpg" alt="DRAPE store admin dashboard: revenue, orders, average order value, revenue trend, sales by category"><br><sub><b>Store admin:</b> sales KPIs, promotions, staff and settings.</sub></td>
+</tr>
+</table>
+
+**What it covers:** a full shopping journey (cart, checkout with cash on delivery or card, order tracking from "placed" to "delivered") · stock levels for each branch · shipment receiving · promo codes with usage limits · revenue, order and conversion dashboards.
+
+**Tools:** v0 · prompt engineering · UX design for 4 user roles
 
 ---
 
