@@ -4,7 +4,6 @@
 
 <p align="center">
   <a href="mailto:zeinakarim@aucegypt.edu"><img src="https://img.shields.io/badge/Email-zeinakarim%40aucegypt.edu-1F3864?style=flat-square&logo=maildotru&logoColor=white" alt="Email"></a>
-  <a href="https://www.linkedin.com/in/zeinaismail"><img src="https://img.shields.io/badge/LinkedIn-zeinaismail-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="Zeina_Ismail_CV.pdf"><img src="https://img.shields.io/badge/CV-PDF-B8792E?style=flat-square&logo=adobeacrobatreader&logoColor=white" alt="CV (PDF)"></a>
 </p>
 
@@ -178,5 +177,5 @@ A clickable MVP for a fashion retailer that links the **online store with its ph
 ---
 
 <p align="center">
-  <b>Let's talk:</b> <a href="mailto:zeinakarim@aucegypt.edu">zeinakarim@aucegypt.edu</a> · <a href="https://www.linkedin.com/in/zeinaismail">LinkedIn</a> · <a href="Zeina_Ismail_CV.pdf">Download my CV</a>
+  <b>Let's talk:</b> <a href="mailto:zeinakarim@aucegypt.edu">zeinakarim@aucegypt.edu</a> · <a href="Zeina_Ismail_CV.pdf">Download my CV</a>
 </p>
